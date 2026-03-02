@@ -1,0 +1,4 @@
+Name: Amirthaa K
+Department: Civil Engineering
+Year: 2nd year
+This is my first GitHub repository
